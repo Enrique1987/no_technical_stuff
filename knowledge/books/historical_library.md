@@ -1,35 +1,44 @@
 # 🏛️ Mi biblioteca de novela histórica
 
-Sección independiente de la fantasía. Registro de libros que has indicado haber leído y tener en tu colección, con tus **valoraciones personales**. No se incluyen precios.
+Sección independiente de [mi biblioteca de fantasía](fantasy_library.md). Aquí se registran las novelas históricas comentadas, separando las valoraciones de sagas de las individuales.
+
+**Nota de inventario:** están confirmadas tus lecturas de las sagas de Escipión y Trajano y tu valoración general de las novelas de Julio César; la **posesión física de cada ejemplar está pendiente de confirmar**. No asignar una puntuación individual a partir de una nota global de la saga.
 
 ## Santiago Posteguillo — Trilogía de Escipión (Africanus)
 
-**Nota de la trilogía: 9,1/10.** 📖 Leída.
+**Valoración personal del conjunto:** 9,1/10.
 
-| Estado | Libro | Mi nota /10 |
-|---|---|---:|
-| ✅ 📖 | Africanus: el hijo del cónsul | 9,1 |
-| ✅ 📖 | Las legiones malditas | 9,1 |
-| ✅ 📖 | La traición de Roma | 9,1 |
+| Estado de posesión | Libro | Lectura | Mi nota individual /10 |
+|---|---|---|---:|
+| Por confirmar | Africanus: el hijo del cónsul | Leído | — |
+| Por confirmar | Las legiones malditas | Leído | — |
+| Por confirmar | La traición de Roma | Leído | — |
 
 ## Santiago Posteguillo — Trilogía de Trajano
 
-**Tu favorita: 9,6/10.** 📖 Leída.
+**Valoración personal del conjunto:** 9,6/10.
 
-| Estado | Libro | Mi nota /10 |
-|---|---|---:|
-| ✅ 📖 | Los asesinos del emperador | 9,6 |
-| ✅ 📖 | Circo Máximo | 9,6 |
-| ✅ 📖 | La legión perdida | 9,6 |
+| Estado de posesión | Libro | Lectura | Mi nota individual /10 |
+|---|---|---|---:|
+| Por confirmar | Los asesinos del emperador | Leído | — |
+| Por confirmar | Circo Máximo | Leído | — |
+| Por confirmar | La legión perdida | Leído | — |
 
-## Santiago Posteguillo — Julio César (tres primeros libros)
+## Santiago Posteguillo — Serie de Julio César
 
-**Valoración de los tres libros: 9,4/10.** 📖 Leídos. La serie continúa: estos son los tres primeros, no una trilogía cerrada.
+**Valoración personal comunicada del conjunto:** aproximadamente 9,3–9,4/10. Las valoraciones y lecturas individuales están pendientes de confirmar. **Serie en curso:** tres de seis novelas previstas publicadas.
 
-| Estado | Libro | Mi nota /10 |
-|---|---|---:|
-| ✅ 📖 | Roma soy yo | 9,4 |
-| ✅ 📖 | Maldita Roma | 9,4 |
-| ✅ 📖 | Los tres mundos | 9,4 |
+| Estado de posesión | Libro | Lectura | Mi nota individual /10 |
+|---|---|---|---:|
+| Por confirmar | Roma soy yo | Por confirmar | — |
+| Por confirmar | Maldita Roma | Por confirmar | — |
+| Por confirmar | Los tres mundos | Por confirmar | — |
 
-> **Resumen:** 9 novelas registradas de Santiago Posteguillo. Las notas se han aplicado por libro según la valoración que has dado a cada conjunto.
+## Excluidos por petición
+
+- *Yo, Julia*
+- *Y Julia retó a los dioses*
+
+Se interpreta «José Julia» como referencia a *Yo, Julia* y su continuación (bilogía de Julia Domna). No se incluyen los ensayos y libros sobre historia de la literatura porque esta sección es de **novela histórica**.
+
+**Resumen:** 9 novelas históricas de Santiago Posteguillo registradas, sin inventar propiedad ni puntuaciones individuales.
