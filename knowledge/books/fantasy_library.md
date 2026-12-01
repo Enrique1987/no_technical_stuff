@@ -1,6 +1,6 @@
 # 📚 Mi biblioteca de fantasía
 
-Aquí guardo **únicamente los libros físicos que ya tengo**. **Todo libro con nota está leído (📖)**; los que todavía no tienen nota pueden estar pendientes de lectura. Cuando consiga un título de la [lista de búsqueda](fantasy_wishlist.md), se elimina de aquella lista y se añade aquí con ✅. No hace falta duplicarlo en ambas.
+Aquí guardo los libros físicos que ya tengo (✅) y registro las compras pendientes de recepción (📦). **Todo libro con nota está leído (📖)**. Al confirmar una compra, retiro el título de la [lista de búsqueda](fantasy_wishlist.md) y lo registro aquí con su estado de recepción.
 
 ## ✅ Ya los tengo
 
@@ -60,6 +60,19 @@ Aquí guardo **únicamente los libros físicos que ya tengo**. **Todo libro con 
 | ✅ 📖 | El imperio final | Brandon Sanderson | 9,4 | Papel |
 | ✅ 📖 | El pozo de la ascensión | Brandon Sanderson | 9,4 | Papel |
 | ✅ 📖 | El héroe de las eras | Brandon Sanderson | 9,4 | Papel |
+
+### Segunda era — Wax & Wayne
+
+**Compra confirmada.** Pedido enviado el 20 de noviembre de 2026. Recepción física pendiente de verificar.
+
+**Edición:** estuche limitado de cuatro volúmenes en castellano, en tapa dura con cantos tintados (ISBN 9791388147012). **Precio del estuche:** 64,60 €.
+
+| Estado | Título | Autor | Mi nota /10 | Formato |
+|---|---|---|---:|---|
+| 📦 Enviado | Aleación de ley | Brandon Sanderson | — | Papel |
+| 📦 Enviado | Sombras de identidad | Brandon Sanderson | — | Papel |
+| 📦 Enviado | Brazales de duelo | Brandon Sanderson | — | Papel |
+| 📦 Enviado | El metal perdido | Brandon Sanderson | — | Papel |
 
 ## Warhammer Fantasy — Gotrek y Félix
 
