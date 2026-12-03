@@ -80,6 +80,7 @@ Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo
 ## Fantasía oscura y épica
 
 - Entre dos fuegos
+- Eterna — Alix E. Harrow (Runas, ISBN 979-13-7009-327-3)
 
 - Las cinco estirpes
 - Kaz el minotauro
