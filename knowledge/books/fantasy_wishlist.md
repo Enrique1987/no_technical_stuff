@@ -79,6 +79,10 @@ Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo
 
 ## Fantasía oscura y épica
 
+- La corte de los cuchillos rotos
+- La torre de los vivos y de los muertos
+- La casa del sacrificio
+
 - Entre dos fuegos
 - Eterna — Alix E. Harrow (Runas, ISBN 979-13-7009-327-3)
 
