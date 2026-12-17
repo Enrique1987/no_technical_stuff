@@ -1,6 +1,6 @@
 # 📚 Mi biblioteca de fantasía
 
-Aquí guardo los libros físicos que ya tengo (✅) y registro las compras pendientes de recepción (📦). **Todo libro con nota está leído (📖)**. Al confirmar una compra, retiro el título de la [lista de búsqueda](fantasy_wishlist.md) y lo registro aquí con su estado de recepción.
+Aquí guardo los libros físicos que ya tengo (✅) y registro las compras pendientes de recepción (📦). **Las notas son definitivas cuando la lectura está terminada (📖); las valoraciones de libros en curso se indican como provisionales.** Al confirmar una compra, retiro el título de la [lista de búsqueda](fantasy_wishlist.md) y lo registro aquí con su estado de recepción.
 
 ## ✅ Ya los tengo
 
@@ -129,10 +129,18 @@ Los otros volúmenes de Thanquol no están confirmados como poseídos.
 | ✅ 📖 | Traición en el norte | Pedro Urvi | 8,5 | Papel |
 | ✅ 📖 | El refugio secreto | Pedro Urvi | 6,5 | Papel |
 
+## John Gwynne — Hermanos de sangre
+
+| Estado | Título | Autor | Mi nota /10 | Lectura |
+|---|---|---|---:|---|
+| 📖 En curso | La sombra de los dioses | John Gwynne | 6,7 (provisional) | A punto de terminar; por obligación, no por gusto |
+
+**Valoración personal (17-12-2026):** No me ha gustado ni ha conseguido engancharme. Me he perdido con nombres, términos y elementos del mundo que se introducen como si el lector ya los conociera, sin el contexto suficiente para mí. Me cuesta seguir la historia y terminaré el libro por obligación. Valoración provisional: 6,7–7/10, pendiente de finalizar la lectura. No valorar todavía el resto de la trilogía.
+
 ## Pendiente de inventariar
 
 - Identificar la otra trilogía de Warhammer que tienes comprada y los títulos de la otra trilogía de Warhammer.
 - Los ómnibus 1 y 2 de Gotrek y Félix están inventariados y excluidos de las búsquedas.
 - Thanquol: primer volumen confirmado; verificar posesión de las continuaciones antes de comprarlas.
 
-> ✅ significa que ya lo tienes; 📖 indica lectura confirmada. La nota es tu valoración personal sobre 10. **Media de Abercrombie (11 libros valorados, incluyendo *Los diablos*): 9,23/10** (incluyendo *Medio rey*, ahora valorado).
+> ✅ significa que ya lo tienes; 📖 indica lectura confirmada, salvo cuando se especifica «En curso». La nota es tu valoración personal sobre 10. **Media de Abercrombie (11 libros valorados, incluyendo *Los diablos*): 9,23/10** (incluyendo *Medio rey*, ahora valorado).
