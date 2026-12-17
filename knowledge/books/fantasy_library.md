@@ -137,6 +137,12 @@ Los otros volúmenes de Thanquol no están confirmados como poseídos.
 
 **Valoración personal (17-12-2026):** No me ha gustado ni ha conseguido engancharme. Me he perdido con nombres, términos y elementos del mundo que se introducen como si el lector ya los conociera, sin el contexto suficiente para mí. Me cuesta seguir la historia y terminaré el libro por obligación. Valoración provisional: 6,7–7/10, pendiente de finalizar la lectura. No valorar todavía el resto de la trilogía.
 
+## Stephen King — La Torre Oscura
+
+| Estado | Título | Autor | Mi nota /10 | Saga |
+|---|---|---|---:|---|
+| ✅ | El pistolero | Stephen King | — | La Torre Oscura, 1 (fantasía oscura y western) |
+
 ## Pendiente de inventariar
 
 - Identificar la otra trilogía de Warhammer que tienes comprada y los títulos de la otra trilogía de Warhammer.
