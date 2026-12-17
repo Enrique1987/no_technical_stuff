@@ -131,7 +131,6 @@ Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo
 - Las naves de la magia
 - Las mentiras de Locke Lamora
 - En costas extrañas
-- El pistolero
 
 - La rebelión goblin
 
