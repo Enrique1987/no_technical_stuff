@@ -110,7 +110,6 @@ Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo
 - La impía oscuridad
 - La justicia de los reyes
 - La tiranía de la fe
-- La sombra de los dioses
 - Príncipe de espinas
 - El imperio del vampiro
 - El imperio de los condenados
