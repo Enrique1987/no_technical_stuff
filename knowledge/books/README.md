@@ -18,6 +18,7 @@
 - [Novela histórica — biblioteca y notas](historical_library.md) — Posteguillo, Escipión, Trajano y Julio César.
 - [Mi biblioteca de novela negra](crime_library.md) — serie completa de Bernie Gunther, con control de ejemplares y notas.
 - [Fantasía de segunda mano](fantasy_wishlist.md) — ofertas y trilogías en castellano, incluido Warhammer Fantasy.
+- [De Arcane a La Era de la Locura](fantasy_genres.md) — géneros, universos y lecturas para explorar la fantasía industrial y el cyberpunk.
 - [Age of Sigmar](age_of_sigmar_wishlist.md) — libros nuevos y usados, recopilatorios y futuras ediciones en castellano.
 
 ## Después, posibles lecturas

@@ -18,6 +18,9 @@ Antes de recomendar, comprobar compras, pedidos en camino y obras incluidas en t
 | Los magos de la pólvora · Brian McClellan | Promesa de sangre · La campaña escarlata · La república de otoño |
 | La guerra de la amapola · R. F. Kuang | La guerra de la amapola · La república del dragón · El dios en llamas |
 | Guardianes de la Ciudadela · Laura Gallego | El bestiario de Axlin · El secreto de Xein · La misión de Rox |
+| Los Huesos Verdes · Fonda Lee | Ciudad de jade · Guerra de jade · Legado de jade |
+| Bas-Lag · China Miéville | La estación de la calle Perdido · La cicatriz · El consejo de hierro |
+| Shadowrun · Los secretos del poder · Robert N. Charrette | Nunca pactes con un dragón · Escoge con cuidado a tus enemigos · Enfréntate a la realidad |
 
 Son opciones de búsqueda para los títulos de abajo. *Dominio*, de Steven Savile, es distinto de *Dominio*, de Darius Hinks, en la lista de Age of Sigmar. La trilogía de Sigmar de Graham McNeill ya está en la biblioteca.
 
@@ -145,9 +148,26 @@ Son opciones de búsqueda para los títulos de abajo. *Dominio*, de Steven Savil
 - El secreto de Xein
 - La misión de Rox
 
+## Fantasía industrial, urbana y cyberpunk
+
+[Guía de géneros y prioridades de lectura](fantasy_genres.md) · Referencias de *Arcane* y *La Era de la Locura*. Los tres títulos de *Los magos de la pólvora* ya figuran en fantasía oscura y épica.
+
+- Ciudad de jade
+- Guerra de jade
+- Legado de jade
+- La estación de la calle Perdido
+- La cicatriz
+- El consejo de hierro
+- Nunca pactes con un dragón
+- Escoge con cuidado a tus enemigos
+- Enfréntate a la realidad
+- Ambessa. Elegida del lobo — C. L. Clark
+
 ## Ciencia ficción
 
 - Amanecer rojo
+- Carbono modificado — Richard K. Morgan (*Altered Carbon*)
+- Neuromante — William Gibson
 
 ## Cómics de fantasía oscura
 
