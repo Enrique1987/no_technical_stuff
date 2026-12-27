@@ -1,8 +1,27 @@
-# 🔎 Libros por buscar
+# Fantasía · Libros de segunda mano
 
-Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo a [mi biblioteca](fantasy_library.md). No buscar los ómnibus de Gotrek y Félix.
+[Volver a libros](README.md) · [Age of Sigmar, nuevos y usados](age_of_sigmar_wishlist.md) · [Mi biblioteca](fantasy_library.md)
 
-## Warhammer Fantasy
+Buscar ofertas en **papel, en castellano y de segunda mano**, en buen estado de lectura. Comparar el precio total con envío a Frankfurt. Dar prioridad a las trilogías completas, los estuches y los ómnibus que permitan ahorrar frente a los libros sueltos. Evitar los ómnibus de Gotrek y Félix y excluir Warhammer 40.000.
+
+Antes de recomendar, comprobar compras, pedidos en camino y obras incluidas en tomos recopilatorios. Al comprar un libro, retirarlo de la lista y registrarlo en [mi biblioteca](fantasy_library.md).
+
+## Trilogías para buscar también en conjunto
+
+| Serie | Títulos de la lista |
+|---|---|
+| La Secesión · Gav Thorpe | Malekith · El Rey Sombrío · Caledor |
+| Nagash · Mike Lee | Nagash el hechicero · Nagash el invencible · Nagash el inmortal |
+| Trilogía de Von Carstein · Steven Savile | Herencia · Dominio · Venganza |
+| El Valle del Viento Helado · R. A. Salvatore | La piedra de cristal · Ríos de plata · La gema del halfling |
+| Empires of Dust · Anna Smith Spark | La corte de los cuchillos rotos · La torre de los vivos y de los muertos · La casa del sacrificio |
+| Los magos de la pólvora · Brian McClellan | Promesa de sangre · La campaña escarlata · La república de otoño |
+| La guerra de la amapola · R. F. Kuang | La guerra de la amapola · La república del dragón · El dios en llamas |
+| Guardianes de la Ciudadela · Laura Gallego | El bestiario de Axlin · El secreto de Xein · La misión de Rox |
+
+Son opciones de búsqueda para los títulos de abajo. *Dominio*, de Steven Savile, es distinto de *Dominio*, de Darius Hinks, en la lista de Age of Sigmar. La trilogía de Sigmar de Graham McNeill ya está en la biblioteca.
+
+## Warhammer Fantasy y The Old World
 
 - El Templo de la Serpiente
 - La maldición del demonio
@@ -52,20 +71,6 @@ Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo
 - Los muertos y los condenados
 - Nigromante
 - Tormenta mágica
-
-## Warhammer Age of Sigmar
-
-- El rey Hueco
-- El reino muerto
-- Gloomspite
-- Guerras del alma
-- Dominio
-- La puerta de los huesos
-- Las puertas de Azyr
-- Guerra por los Reinos Mortales (ómnibus)
-- Realmslayer
-- Soulslayer
-- Blightslayer
 
 ## Reinos Olvidados
 
@@ -143,6 +148,7 @@ Solo títulos en castellano. Al comprar uno, retirarlo de esta lista y añadirlo
 ## Ciencia ficción
 
 - Amanecer rojo
+
 ## Cómics de fantasía oscura
 
 - Las crónicas de Fellspyre
