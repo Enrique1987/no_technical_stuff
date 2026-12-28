@@ -10,7 +10,9 @@ Antes de recomendar, comprobar compras, pedidos en camino y obras incluidas en t
 
 **28 de diciembre de 2026.** Dar preferencia al steampunk en las búsquedas de nuevas lecturas. Mantener también en el radar arcanepunk, cyberpunk, dieselpunk, biopunk, New Weird y science fantasy. [Ver la guía de los siete géneros](fantasy_genres.md#siete-géneros-en-el-radar).
 
-Primeros candidatos para comparar de segunda mano. Los ISBN identifican una edición en papel de cada novela. También valen otras ediciones en castellano.
+**Estos tres libros se buscan sin prisa.** El steampunk sigue siendo el género prioritario, pero para estos títulos merece la pena esperar una buena oferta de segunda mano. En la revisión mensual, dar preferencia a los ejemplares por debajo de 10 € y tomar como referencia 14 € por libro con envío a Frankfurt. Si faltan los portes, dejar el total sin confirmar.
+
+Los ISBN identifican una edición en papel de cada novela. También valen otras ediciones en castellano.
 
 - El ascenso de Senlin — Josiah Bancroft · ISBN 9788412589689
 - La máquina diferencial — William Gibson y Bruce Sterling · ISBN 9788498002812
