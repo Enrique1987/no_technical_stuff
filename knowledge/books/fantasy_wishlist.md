@@ -6,6 +6,16 @@ Buscar ofertas en **papel, en castellano y de segunda mano**, en buen estado de 
 
 Antes de recomendar, comprobar compras, pedidos en camino y obras incluidas en tomos recopilatorios. Al comprar un libro, retirarlo de la lista y registrarlo en [mi biblioteca](fantasy_library.md).
 
+## Steampunk · Prioridad actual
+
+**28 de diciembre de 2026.** Dar preferencia al steampunk en las búsquedas de nuevas lecturas. Mantener también en el radar arcanepunk, cyberpunk, dieselpunk, biopunk, New Weird y science fantasy. [Ver la guía de los siete géneros](fantasy_genres.md#siete-géneros-en-el-radar).
+
+Primeros candidatos para comparar de segunda mano. Los ISBN identifican una edición en papel de cada novela. También valen otras ediciones en castellano.
+
+- El ascenso de Senlin — Josiah Bancroft · ISBN 9788412589689
+- La máquina diferencial — William Gibson y Bruce Sterling · ISBN 9788498002812
+- Boneshaker — Cherie Priest · ISBN 9788490181386
+
 ## Trilogías para buscar también en conjunto
 
 | Serie | Títulos de la lista |

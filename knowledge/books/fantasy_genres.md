@@ -2,7 +2,19 @@
 
 [Libros](README.md) · [Lista de búsqueda](fantasy_wishlist.md) · [Mi biblioteca](fantasy_library.md) · [Age of Sigmar](age_of_sigmar_wishlist.md)
 
-**27 de diciembre de 2026** · Guía para elegir futuras lecturas en papel y en castellano.
+**28 de diciembre de 2026 · Prioridad actual: steampunk.** También quiero seguir el arcanepunk, el cyberpunk, el dieselpunk, el biopunk, el New Weird y la science fantasy, sin orden de preferencia entre esos seis géneros.
+
+## Steampunk
+
+Busco novelas en las que las máquinas cambien quién controla una ciudad, quién puede moverse por ella y quién se queda atrás. Estas tres propuestas en papel y en castellano exploran aspectos distintos.
+
+| Si me interesa… | Por dónde empezar | Qué voy a encontrar |
+|---|---|---|
+| La división entre Piltover y Zaun | [**El ascenso de Senlin**](https://redkeybooks.com/el-ascenso-de-senlin/) · Josiah Bancroft | Un maestro busca a su esposa en una torre cuyos pisos son reinos con sus propias reglas. Abre la tetralogía *Los libros de Babel*. |
+| El conflicto social de *La Era de la Locura* | [**La máquina diferencial**](https://books.google.com/books/about/La_m%C3%A1quina_diferencial.html?id=mm3hAgAACAAJ) · William Gibson y Bruce Sterling | En 1855 la informática ya funciona a vapor. El avance de las máquinas provoca revueltas y una lucha por controlar la información. |
+| Los inventos peligrosos y el aire tóxico de Zaun | [**Boneshaker**](https://www.elkar.eus/es/liburu_fitxa/boneshaker/priest-cherie/9788490181386) · Cherie Priest | Una perforadora libera un gas que deja una parte de Seattle aislada tras un muro. Aquí pesan más el terror y la supervivencia. |
+
+## Otras lecturas según el ambiente
 
 Si quiero volver a **Zaun**, empezaría por *La estación de la calle Perdido*. Si quiero una familia dividida por el poder, elegiría *Ciudad de jade*. Para ver qué pasa cuando los dragones tienen intereses empresariales y los mercenarios llevan implantes, probaría *Nunca pactes con un dragón*.
 
@@ -10,11 +22,11 @@ Si quiero volver a **Zaun**, empezaría por *La estación de la calle Perdido*. 
 
 En *Arcane* me atrae que Piltover y Zaun parezcan dos futuros distintos dentro de una misma ciudad. Arriba, la magia transforma la industria. Abajo, los inventos, las prótesis y los experimentos químicos ayudan a sobrevivir y también dan poder a quienes los controlan.
 
-**Hipótesis de lectura.** El éxito de *La Era de la Locura* sugiere que merece la pena empezar por el grimdark industrial. Al comparar dos novelas, dar ventaja a la que tenga personajes con intereses enfrentados, ambición política, lealtades familiares, humor negro y decisiones con consecuencias. Otra pista valiosa es que haya puntos de vista no humanos.
+El grimdark industrial de *La Era de la Locura* sirve de referencia para elegir entre novelas steampunk. Al comparar dos novelas, dar ventaja a la que tenga personajes con intereses enfrentados, ambición política, lealtades familiares, humor negro y decisiones con consecuencias. Otra pista valiosa es que haya puntos de vista no humanos.
 
-## Por dónde empezar
+## Recomendaciones complementarias
 
-El orden es orientativo. Las prioridades son recomendaciones, no notas personales.
+Este orden orientativo se aplica solo a las alternativas que siguen. La prioridad actual está en la [selección de steampunk](#steampunk).
 
 | Prioridad | Primera lectura | Por qué probarla | Qué puede fallar |
 |---|---|---|---|
@@ -29,20 +41,27 @@ El orden es orientativo. Las prioridades son recomendaciones, no notas personale
 
 Los títulos de las trilogías, en orden, están en la [lista de búsqueda por lotes](fantasy_wishlist.md#trilogías-para-buscar-también-en-conjunto). Comprobar compras y pedidos antes de buscar ofertas.
 
-## Géneros y palabras clave
+## Siete géneros en el radar
 
 Las etiquetas se solapan. Sirven para descubrir novelas aunque la librería las clasifique solo como fantasía o ciencia ficción.
 
 | Términos de búsqueda | Qué buscar | Referencias |
 |---|---|---|
-| **Grimdark industrial** · fantasía industrial oscura | Revolución industrial, desigualdad, luchas obreras y personajes moralmente grises. | *La Era de la Locura* |
-| **Arcanepunk** · magitek · tecnología mágica | Magia que se fabrica, se vende y hace funcionar máquinas o transportes. | El hextech de *Arcane*, los trenes y autómatas de *Eberron* |
 | **Steampunk** · retrofuturismo victoriano | Dirigibles, talleres, ingeniería mecánica y ciudades industriales. | *Dishonored*, *Malifaux*, los Kharadron |
+| **Arcanepunk** · magitek · tecnología mágica | Magia que se fabrica, se vende y hace funcionar máquinas o transportes. | El hextech de *Arcane*, los trenes y autómatas de *Eberron* |
 | **Cyberpunk** · ciberpunk | Implantes, redes, mercenarios y corporaciones con más poder que los gobiernos. | *Cyberpunk 2077*, *Neuromante*, *Shadowrun* |
 | **Dieselpunk** | Motores, aviación, maquinaria de guerra y estética de entreguerras. | *Iron Harvest* |
 | **Biopunk** | Alteraciones del cuerpo, drogas, mutaciones y experimentos biológicos. | *BioShock*, los laboratorios de Zaun |
 | **New Weird** · fantasía extraña | Ciudades grotescas, horror, ciencia y sociedades de especies no humanas. | *Bas-Lag* |
 | **Science fantasy** · fantasía científica | Tecnología avanzada junto a magia y poderes sobrenaturales. | *Warhammer 40.000* como referencia estética, excluido de las compras |
+
+### Otros géneros afines
+
+Estas dos etiquetas ayudan a afinar las búsquedas cuando interesan la política o los conflictos militares.
+
+| Términos de búsqueda | Qué buscar | Referencias |
+|---|---|---|
+| **Grimdark industrial** · fantasía industrial oscura | Revolución industrial, desigualdad, luchas obreras y personajes moralmente grises. | *La Era de la Locura* |
 | **Flintlock fantasy** · fantasía de pólvora | Fusiles, ejércitos y revoluciones junto a sistemas de magia. | *Los magos de la pólvora* |
 
 ## Mundos para seguir explorando
