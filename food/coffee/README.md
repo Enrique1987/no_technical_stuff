@@ -13,7 +13,7 @@ La nota refleja cuánto me ha gustado el café. El precio influye en si lo volve
 | **9** | **Kaffee Pura · Bonga Forest** (Etiopía) | El mejor que había probado hasta entonces. | 22/10/2025 |
 | **8,5** | **Wacker’s Kaffee · Espresso Costa Rica** | Empecé con un 8 en noviembre. Por 36 €/kg lo elegiría antes que el BUNCA. | 13/12/2025 |
 | **8,5** | **Juan Valdez** | Me gustó mucho. Falta identificar la variedad del paquete. | 23/08/2025 |
-| **7** | **Dallmayr · Crema d’Oro** | Al abrirlo le di un 4 al aroma. En taza me sorprendió para bien. Suave y muy correcto para diario, aunque echo en falta el origen. | 02/08/2025 y 28/02/2026 |
+| **7** | **Dallmayr · Crema d’Oro** | **Un café cumplidor para el día a día.** Lo elegiría un martes por la mañana, mientras trabajo y quiero cafeína. Para una ocasión especial elegiría otro. Es suave y en taza me sorprendió para bien, aunque al aroma le di un 4 y echo en falta el origen. | 02/08/2025, 28/02/2026 y 29/12/2026 |
 | **7** | **BUNCA · Espresso Rich Cream** | Por unos 20 €/kg lo consideraría. A los 36 €/kg que pagué, no repetiría. | 13/12/2025 |
 | **6,5–7** | **Faires Pfund · Bio Caffè Crema** | Empecé con un 6,5 y lo aprecié más después de probar el Gorilla. A 12 €/kg me sirve si no hay una opción mejor. | 13–24/04/2025 |
 | **6,5** | **Gorilla · Crema** (bolsa negra) | Un 6,5 como mucho. Esperaba más por 20 €/kg, aunque le daría otra oportunidad. | 24/04/2025 |
@@ -21,7 +21,14 @@ La nota refleja cuánto me ha gustado el café. El precio influye en si lo volve
 | **6** | **Tchibo · Privat Kaffee Brazil Mild** | El aroma prometía más que el sabor. Corregí el 6,5 inicial al día siguiente. | 17/11/2025 |
 | **5,5–6** | **Fairglobe · Bio Espresso** | No lo volvería a comprar. | 24/04/2025 |
 
-**Dos referencias generales de abril de 2025.** Al Lavazza habitual le daba un 5–6 y al Jacobs un 5. No identifiqué los paquetes concretos, así que estas notas no se aplican a toda la marca.
+### Cafés sin variedad identificada
+
+Estas notas corresponden a los cafés que probé en abril de 2025. Me falta identificar los paquetes concretos.
+
+| Nota sobre 10 | Café |
+|---:|---|
+| **5–6** | Lavazza habitual |
+| **5** | Jacobs |
 
 ## Sin nota
 
